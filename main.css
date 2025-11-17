@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family:  Inter;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.all{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 25px;
+}
+
+.tt2{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.paint{
+    font-size: 40px;
+    color: #369EFF;
+}
+
+img{
+    width: 55%;
+}
+
+.wi{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.gras{
+    font-size: 24px;
+    color: #3E3E3E;
+    font-weight: 900;
+    width: 80%;
+}
+
+.gray{
+    color: #808080;
+}
+
+.color{
+    display: flex;
+    flex-direction: column;
+}
+
+.orange{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    background-color: #FBDF93;
+    width: 100%;
+    height: 50vh;
+}
+
+.green{
+     display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    background-color: #D3FB93;
+    width: 100%;
+    height: 50vh;
+}
+
+.purple{
+     display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    background-color: #E193FB;
+    width: 100%;
+    height: 50vh;
+}
+
+.blue{
+        display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    background-color: #93F0FB;
+    width: 100%;
+    height: 50vh;
+}
+
+.yellow{
+       display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 30px;
+    background-color:#F7FB93;
+    width: 100%;
+    height: 50vh;
+}
+
+.tt{
+    color: #1E1E1E;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+@media screen and (min-width:834px) {
+      .all{
+        display: none;
+      }
+}
+
+@media screen and (min-width:1440px) {
+     .all{
+        display: flex;
+        flex-direction: row;
+        padding: 50px 0px 50px 0px;
+        gap: 40px;
+     }
+
+     .tt2{
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        text-align: center;
+        gap: 40px;
+        width: 70%;
+     }
+
+     .paint{
+        font-size: 58px;
+     }
+
+     .gras{
+        width: 49%;
+        font-size: 32px;
+     }
+
+     .gray{
+        width: 65%;
+        text-align: end;
+        font-size: 17px;
+     }
+
+     img{
+        width: 45%;
+     }
+
+     .color{
+        display: flex;
+        flex-direction: row ;
+     }
+}
